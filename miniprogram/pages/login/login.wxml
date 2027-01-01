@@ -1,0 +1,48 @@
+<view class="login-page">
+  <view class="login-wrap">
+    <view class="mascot-header">
+      <image class="mascot-img float-anim" src="/assets/mascot/robot-hi.png" mode="aspectFit" />
+      <view class="login-title">学员账号登录</view>
+      <view class="login-sub">请输入老师发放的白名单手机号与密码</view>
+    </view>
+
+    <view class="card form-card">
+      <view class="field">
+        <view class="field-lbl">手机号 / 账号</view>
+        <input
+          class="field-input"
+          type="text"
+          maxlength="20"
+          placeholder="请输入白名单手机号"
+          value="{{phone}}"
+          bindinput="onPhoneInput"
+        />
+      </view>
+
+      <view class="field">
+        <view class="field-lbl">密码</view>
+        <view class="pwd-row">
+          <input
+            class="field-input pwd-input"
+            password="{{!showPwd}}"
+            maxlength="32"
+            placeholder="请输入密码"
+            value="{{password}}"
+            bindinput="onPasswordInput"
+          />
+          <view class="tap-btn eye-btn" bindtap="onTogglePwd">{{showPwd ? '隐藏' : '显示'}}</view>
+        </view>
+      </view>
+
+      <view wx:if="{{errorMsg}}" class="err-bar">{{errorMsg}}</view>
+
+      <view
+        class="tap-btn submit-btn {{submitting ? 'is-busy' : ''}}"
+        hover-class="tap-active"
+        bindtap="onSubmit"
+      >{{submitting ? '正在登录...' : '登录并开始闯关'}}</view>
+    </view>
+
+    <view class="back-link" bindtap="onBackHome">先逛逛首页试卷 ›</view>
+  </view>
+</view>

@@ -1,0 +1,15 @@
+# 域名备案通过且已添加 DNS 解析 A 记录 (api.andyxp.cn -> 8.152.213.123) 后，
+# Caddy 会自动申请并续期免费 Let's Encrypt HTTPS 证书！
+api.andyxp.cn {
+    encode gzip zstd
+
+    # 静态高清题图直接由 Caddy 高速分发 + 1年强缓存
+    handle_path /static/questions/* {
+        root * /opt/sxhw-mif/assets/questions
+        header Cache-Control "public, max-age=31536000, immutable"
+        file_server
+    }
+
+    # 其余所有 API 请求转发给本机 Node.js 服务
+    reverse_proxy 127.0.0.1:3000
+}

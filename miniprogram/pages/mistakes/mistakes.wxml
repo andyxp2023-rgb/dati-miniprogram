@@ -1,0 +1,191 @@
+<view class="mistakes-page">
+  <!-- 顶部切换与等级胶囊 -->
+  <view class="filter-header">
+    <view class="seg-bar">
+      <view
+        class="tap-btn seg-item {{masteredFilter === '0' ? 'active' : ''}}"
+        data-val="0"
+        bindtap="onSwitchStatus"
+      >待攻克</view>
+      <view
+        class="tap-btn seg-item {{masteredFilter === '1' ? 'active' : ''}}"
+        data-val="1"
+        bindtap="onSwitchStatus"
+      >已掌握</view>
+    </view>
+
+    <scroll-view class="lvl-scroll" scroll-x enable-flex show-scrollbar="{{false}}">
+      <view class="lvl-row">
+        <view
+          wx:for="{{levelTabs}}"
+          wx:key="value"
+          class="tap-btn lvl-pill {{levelFilter === item.value ? 'active' : ''}}"
+          data-val="{{item.value}}"
+          bindtap="onSwitchLevel"
+        >{{item.label}}</view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <view class="container" style="padding-top: 24rpx;">
+    <view wx:if="{{!loggedIn}}" class="empty-box">
+      <image class="empty-mascot float-anim" src="/assets/mascot/robot-study.png" mode="aspectFit" />
+      <view class="empty-title">登录学员账号查看错题本</view>
+      <view class="muted" style="margin-bottom: 32rpx;">登录后自动同步所有错题与反思笔记</view>
+      <view class="tap-btn btn-primary" style="width: 320rpx;" hover-class="tap-active" bindtap="onGoLogin">立即登录</view>
+    </view>
+
+    <view wx:elif="{{loading}}" class="card loading-box">
+      <text class="muted">正在翻开错题本...</text>
+    </view>
+
+    <!-- 活泼毛毡机器人空态 -->
+    <view wx:elif="{{items.length === 0}}" class="empty-box">
+      <image class="empty-mascot float-anim" src="/assets/mascot/robot-study.png" mode="aspectFit" />
+      <view class="empty-title">{{masteredFilter === '0' ? '当前没有待攻克错题' : '还没有已掌握错题'}}</view>
+      <view class="muted">交卷后答错的题目会自动收录到这里</view>
+    </view>
+
+    <view wx:for="{{items}}" wx:key="questionId" class="card mistake-card">
+      <view class="row-between" style="margin-bottom: 16rpx;">
+        <view class="row" style="gap: 10rpx;">
+          <text class="badge" style="background: {{item.bgColor}}; color: {{item.themeColor}};">L{{item.level}}</text>
+          <text class="m-paper">{{item.paperType === 'exam' ? '真题' : '样题'}} · 第{{item.displayNo}}题</text>
+        </view>
+        <text class="wrong-badge">错 {{item.wrongCount}} 次</text>
+      </view>
+
+      <!-- 原题图 -->
+      <view class="img-box">
+        <image
+          wx:if="{{item.contextImageUrl}}"
+          class="m-img"
+          src="{{item.contextImageUrl}}"
+          mode="widthFix"
+          lazy-load
+          data-url="{{item.contextImageUrl}}"
+          bindtap="onPreviewImage"
+        />
+        <image
+          class="m-img"
+          src="{{item.imageUrl}}"
+          mode="widthFix"
+          lazy-load
+          data-url="{{item.imageUrl}}"
+          bindtap="onPreviewImage"
+        />
+      </view>
+
+      <!-- 答案速览 -->
+      <view class="ans-bar row-between">
+        <text class="muted">上次：{{item.lastWrongAnswer || '未答'}}</text>
+        <view
+          class="reveal-btn"
+          data-id="{{item.questionId}}"
+          bindtap="onToggleReveal"
+        >
+          {{revealMap[item.questionId] ? '答案：' + item.correctAnswer + '（藏）' : '看答案'}}
+        </view>
+      </view>
+
+      <!-- 错因与反思（有填写才显示） -->
+      <view class="reflect-box" wx:if="{{item.errorReasons.length > 0 || item.reflection}}">
+        <view class="reason-row" wx:if="{{item.errorReasons.length > 0}}">
+          <text wx:for="{{item.errorReasons}}" wx:for-item="rs" wx:key="*this" class="reason-chip">{{rs}}</text>
+        </view>
+        <view class="ref-text" wx:if="{{item.reflection}}">{{item.reflection}}</view>
+      </view>
+
+      <!-- 3 个简洁居中触感按钮 -->
+      <view class="m-actions">
+        <view
+          class="tap-btn m-btn m-btn-primary"
+          hover-class="tap-active"
+          data-index="{{index}}"
+          bindtap="onOpenRetry"
+        >重做</view>
+        <view
+          class="tap-btn m-btn m-btn-outline"
+          hover-class="tap-active"
+          data-index="{{index}}"
+          bindtap="onOpenReflect"
+        >写反思</view>
+        <view
+          class="tap-btn m-btn m-btn-ghost"
+          hover-class="tap-active"
+          data-index="{{index}}"
+          bindtap="onToggleMastered"
+        >{{item.mastered ? '再复习' : '已掌握'}}</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 重做弹窗 -->
+  <view wx:if="{{retryItem}}" class="modal-mask" bindtap="onCloseRetry">
+    <view class="modal-panel safe-bottom" catchtap="noop">
+      <view class="row-between modal-head">
+        <text class="modal-title">重做 · 第{{retryItem.displayNo}}题</text>
+        <view class="modal-close" bindtap="onCloseRetry">✕</view>
+      </view>
+
+      <block wx:if="{{retryItem.inputType === 'choice'}}">
+        <view class="opt-row">
+          <view
+            wx:for="{{retryItem.options}}"
+            wx:key="*this"
+            class="tap-btn opt-btn {{retryAnswer === item ? 'selected' : ''}}"
+            hover-class="tap-active"
+            data-val="{{item}}"
+            bindtap="onPickRetryOption"
+          >{{item}}</view>
+        </view>
+      </block>
+      <block wx:else>
+        <input
+          class="retry-input"
+          type="number"
+          placeholder="输入整数答案"
+          value="{{retryAnswer}}"
+          bindinput="onRetryInput"
+        />
+      </block>
+
+      <view wx:if="{{retryResult}}" class="retry-fb {{retryResult.isCorrect ? 'ok' : 'err'}}">
+        {{retryResult.isCorrect ? '✓ 答对啦！已自动标为已掌握' : '✗ 答案是 ' + retryResult.correctAnswer + '，再消化一下'}}
+      </view>
+
+      <view class="tap-btn btn-primary" style="margin-top: 26rpx;" hover-class="tap-active" bindtap="onSubmitRetry">
+        提交答案
+      </view>
+    </view>
+  </view>
+
+  <!-- 错因与反思弹窗 -->
+  <view wx:if="{{reflectItem}}" class="modal-mask" bindtap="onCloseReflect">
+    <view class="modal-panel safe-bottom" catchtap="noop">
+      <view class="row-between modal-head">
+        <text class="modal-title">错因与反思</text>
+        <view class="modal-close" bindtap="onCloseReflect">✕</view>
+      </view>
+      <view class="reason-picker">
+        <view
+          wx:for="{{presetReasons}}"
+          wx:key="*this"
+          class="tap-btn pick-chip {{selectedReasonMap[item] ? 'active' : ''}}"
+          data-val="{{item}}"
+          bindtap="onToggleReason"
+        >{{item}}</view>
+      </view>
+      <textarea
+        class="reflect-textarea"
+        placeholder="写一句提醒自己的解题思路..."
+        maxlength="300"
+        value="{{reflectDraft}}"
+        bindinput="onReflectInput"
+      />
+      <view class="tap-btn btn-primary" style="margin-top: 26rpx;" hover-class="tap-active" bindtap="onSaveReflect">
+        保存
+      </view>
+    </view>
+  </view>
+</view>

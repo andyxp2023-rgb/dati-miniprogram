@@ -1,0 +1,214 @@
+[
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "s",
+      "l"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 空间想象/逻辑推理 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "n"
+    ],
+    "soloLevel": "M",
+    "raw": "CoreCompetency 数感与计算 M(多点结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "n",
+      "i"
+    ],
+    "soloLevel": "M",
+    "raw": "CoreCompetency 信息处理与统计/数感与计算 M(多点结构)"
+  },
+  {
+    "competencies": [
+      "s",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 空间想象/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "i"
+    ],
+    "soloLevel": "M",
+    "raw": "CoreCompetency 信息处理与统计/逻辑推理 M(多点结构)"
+  },
+  {
+    "competencies": [
+      "s",
+      "l"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 空间想象/逻辑推理 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "l"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 数感与计算/逻辑推理 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 数感与计算/逻辑推理 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "l"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "s",
+      "n"
+    ],
+    "soloLevel": "M",
+    "raw": "CoreCompetency 空间想象/数感与计算 M(多点结构)"
+  },
+  {
+    "competencies": [
+      "l"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "n",
+      "i"
+    ],
+    "soloLevel": "E",
+    "raw": "CoreCompetency 信息处理与统计/数感与计算 E(抽象拓展结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "s",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 空间想象/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "s",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 空间想象/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 数感与计算/逻辑推理 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "s",
+      "l"
+    ],
+    "soloLevel": "E",
+    "raw": "CoreCompetency 空间想象/逻辑推理 E(抽象拓展结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "R",
+    "raw": "CoreCompetency 逻辑推理/数感与计算 R(关联结构)"
+  },
+  {
+    "competencies": [
+      "s",
+      "l"
+    ],
+    "soloLevel": "E",
+    "raw": "CoreCompetency 逻辑推理/空间想象 E(抽象拓展结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "E",
+    "raw": "CoreCompetency 逻辑推理/数感与计算 E(抽象拓展结构)"
+  },
+  {
+    "competencies": [
+      "l",
+      "n"
+    ],
+    "soloLevel": "E",
+    "raw": "CoreCompetency 逻辑推理/数感与计算 E(抽象拓展结构)"
+  }
+]

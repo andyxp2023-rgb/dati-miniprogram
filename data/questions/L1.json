@@ -1,0 +1,1600 @@
+{
+  "level": 1,
+  "version": "2026.12.28",
+  "questions": [
+    {
+      "questionId": "L1-sample-01",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 1,
+      "groupNo": 1,
+      "subNo": null,
+      "displayNo": "1",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "C",
+      "competencies": [
+        "l"
+      ],
+      "competencyNames": [
+        "逻辑推理"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/sample/q01.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第1题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-02",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 2,
+      "groupNo": 2,
+      "subNo": null,
+      "displayNo": "2",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "A",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "U",
+      "soloName": "U(单点结构)",
+      "image": "questions/L1/sample/q02.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第2题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-03",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 3,
+      "groupNo": 3,
+      "subNo": null,
+      "displayNo": "3",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "C",
+      "competencies": [
+        "n"
+      ],
+      "competencyNames": [
+        "数感与计算"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/sample/q03.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第3题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-04",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 4,
+      "groupNo": 4,
+      "subNo": null,
+      "displayNo": "4",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "B",
+      "competencies": [
+        "i",
+        "a"
+      ],
+      "competencyNames": [
+        "信息处理与统计",
+        "生活应用与常识"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/sample/q04.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第4题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-05",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 5,
+      "groupNo": 5,
+      "subNo": null,
+      "displayNo": "5",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "C",
+      "competencies": [
+        "a"
+      ],
+      "competencyNames": [
+        "生活应用与常识"
+      ],
+      "soloLevel": "U",
+      "soloName": "U(单点结构)",
+      "image": "questions/L1/sample/q05.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第5题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-06",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 6,
+      "groupNo": 6,
+      "subNo": null,
+      "displayNo": "6",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "D",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/sample/q06.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第6题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-07",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 7,
+      "groupNo": 7,
+      "subNo": null,
+      "displayNo": "7",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "E",
+      "competencies": [
+        "n"
+      ],
+      "competencyNames": [
+        "数感与计算"
+      ],
+      "soloLevel": "U",
+      "soloName": "U(单点结构)",
+      "image": "questions/L1/sample/q07.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第7题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-08",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 8,
+      "groupNo": 8,
+      "subNo": null,
+      "displayNo": "8",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "B",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/sample/q08.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第8题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-09",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 9,
+      "groupNo": 9,
+      "subNo": null,
+      "displayNo": "9",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "B",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/sample/q09.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第9题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-10",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 10,
+      "groupNo": 10,
+      "subNo": null,
+      "displayNo": "10",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "A",
+      "competencies": [
+        "i",
+        "a"
+      ],
+      "competencyNames": [
+        "信息处理与统计",
+        "生活应用与常识"
+      ],
+      "soloLevel": "U",
+      "soloName": "U(单点结构)",
+      "image": "questions/L1/sample/q10.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第10题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-11",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 11,
+      "groupNo": 11,
+      "subNo": null,
+      "displayNo": "11",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "B",
+      "competencies": [
+        "l",
+        "s"
+      ],
+      "competencyNames": [
+        "逻辑推理",
+        "空间想象"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/sample/q11.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第11题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-12",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 12,
+      "groupNo": 12,
+      "subNo": null,
+      "displayNo": "12",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "B",
+      "competencies": [
+        "i",
+        "n"
+      ],
+      "competencyNames": [
+        "信息处理与统计",
+        "数感与计算"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/sample/q12.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第12题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-13",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 13,
+      "groupNo": 13,
+      "subNo": null,
+      "displayNo": "13",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "C",
+      "competencies": [
+        "l",
+        "p"
+      ],
+      "competencyNames": [
+        "逻辑推理",
+        "问题解决"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/sample/q13.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第13题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-14",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 14,
+      "groupNo": 14,
+      "subNo": null,
+      "displayNo": "14",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "C",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/sample/q14.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第14题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-15",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 15,
+      "groupNo": 15,
+      "subNo": null,
+      "displayNo": "15",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "D",
+      "competencies": [
+        "n"
+      ],
+      "competencyNames": [
+        "数感与计算"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/sample/q15.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第15题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-16",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 16,
+      "groupNo": 16,
+      "subNo": null,
+      "displayNo": "16",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "C",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "E",
+      "soloName": "E(抽象拓展结构)",
+      "image": "questions/L1/sample/q16.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第16题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-17",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 17,
+      "groupNo": 17,
+      "subNo": null,
+      "displayNo": "17",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "D",
+      "competencies": [
+        "i",
+        "l"
+      ],
+      "competencyNames": [
+        "信息处理与统计",
+        "逻辑推理"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/sample/q17.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第17题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-18",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 18,
+      "groupNo": 18,
+      "subNo": null,
+      "displayNo": "18",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "D",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/sample/q18.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第18题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-19",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 19,
+      "groupNo": 19,
+      "subNo": null,
+      "displayNo": "19",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "C",
+      "competencies": [
+        "l"
+      ],
+      "competencyNames": [
+        "逻辑推理"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/sample/q19.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第19题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-20",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 20,
+      "groupNo": 20,
+      "subNo": null,
+      "displayNo": "20",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "C",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/sample/q20.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第20题.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-21-1",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 21,
+      "groupNo": 21,
+      "subNo": 1,
+      "displayNo": "探究(1)",
+      "part": "inquiry",
+      "partName": "探究创新题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 7,
+      "answer": "B",
+      "competencies": [
+        "l"
+      ],
+      "competencyNames": [
+        "逻辑推理"
+      ],
+      "soloLevel": "E",
+      "soloName": "E(抽象拓展结构)",
+      "image": "questions/L1/sample/q21_1.webp",
+      "contextImage": "questions/L1/sample/q21_context.webp",
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第21题探究创新.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-sample-21-2",
+      "paperId": "L1-sample",
+      "level": 1,
+      "paperType": "sample",
+      "seq": 22,
+      "groupNo": 21,
+      "subNo": 2,
+      "displayNo": "探究(2)",
+      "part": "inquiry",
+      "partName": "探究创新题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 8,
+      "answer": "E",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "U",
+      "soloName": "U(单点结构)",
+      "image": "questions/L1/sample/q21_2.webp",
+      "contextImage": "questions/L1/sample/q21_context.webp",
+      "summary": "",
+      "videoFile": "L1/L1样题_new/L1样题-第21题探究创新.mp4",
+      "tagSource": "pdf_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-01",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 1,
+      "groupNo": 1,
+      "subNo": null,
+      "displayNo": "1",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "C",
+      "competencies": [
+        "l",
+        "s"
+      ],
+      "competencyNames": [
+        "逻辑推理",
+        "空间想象"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/exam_202611/q01.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第1题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-02",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 2,
+      "groupNo": 2,
+      "subNo": null,
+      "displayNo": "2",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "B",
+      "competencies": [
+        "s"
+      ],
+      "competencyNames": [
+        "空间想象"
+      ],
+      "soloLevel": "U",
+      "soloName": "U(单点结构)",
+      "image": "questions/L1/exam_202611/q02.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第2题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-03",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 3,
+      "groupNo": 3,
+      "subNo": null,
+      "displayNo": "3",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "C",
+      "competencies": [
+        "n",
+        "l"
+      ],
+      "competencyNames": [
+        "数感与计算",
+        "逻辑推理"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/exam_202611/q03.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第3题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-04",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 4,
+      "groupNo": 4,
+      "subNo": null,
+      "displayNo": "4",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "D",
+      "competencies": [
+        "i",
+        "a"
+      ],
+      "competencyNames": [
+        "信息处理与统计",
+        "生活应用与常识"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/exam_202611/q04.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第4题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-05",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 5,
+      "groupNo": 5,
+      "subNo": null,
+      "displayNo": "5",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 3,
+      "answer": "E",
+      "competencies": [
+        "a",
+        "s"
+      ],
+      "competencyNames": [
+        "生活应用与常识",
+        "空间想象"
+      ],
+      "soloLevel": "U",
+      "soloName": "U(单点结构)",
+      "image": "questions/L1/exam_202611/q05.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第5题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-06",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 6,
+      "groupNo": 6,
+      "subNo": null,
+      "displayNo": "6",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "B",
+      "competencies": [
+        "s",
+        "l"
+      ],
+      "competencyNames": [
+        "空间想象",
+        "逻辑推理"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/exam_202611/q06.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第6题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-07",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 7,
+      "groupNo": 7,
+      "subNo": null,
+      "displayNo": "7",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "E",
+      "competencies": [
+        "n",
+        "l"
+      ],
+      "competencyNames": [
+        "数感与计算",
+        "逻辑推理"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q07.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第7题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-08",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 8,
+      "groupNo": 8,
+      "subNo": null,
+      "displayNo": "8",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "C",
+      "competencies": [
+        "s",
+        "l"
+      ],
+      "competencyNames": [
+        "空间想象",
+        "逻辑推理"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q08.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第8题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-09",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 9,
+      "groupNo": 9,
+      "subNo": null,
+      "displayNo": "9",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "C",
+      "competencies": [
+        "s",
+        "l"
+      ],
+      "competencyNames": [
+        "空间想象",
+        "逻辑推理"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q09.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第9题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-10",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 10,
+      "groupNo": 10,
+      "subNo": null,
+      "displayNo": "10",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "B",
+      "competencies": [
+        "i",
+        "a"
+      ],
+      "competencyNames": [
+        "信息处理与统计",
+        "生活应用与常识"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/exam_202611/q10.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第10题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-11",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 11,
+      "groupNo": 11,
+      "subNo": null,
+      "displayNo": "11",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "E",
+      "competencies": [
+        "l",
+        "s"
+      ],
+      "competencyNames": [
+        "逻辑推理",
+        "空间想象"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/exam_202611/q11.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第11题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-12",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 12,
+      "groupNo": 12,
+      "subNo": null,
+      "displayNo": "12",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "D",
+      "competencies": [
+        "l",
+        "s"
+      ],
+      "competencyNames": [
+        "逻辑推理",
+        "空间想象"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/exam_202611/q12.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第12题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-13",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 13,
+      "groupNo": 13,
+      "subNo": null,
+      "displayNo": "13",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "D",
+      "competencies": [
+        "i",
+        "n"
+      ],
+      "competencyNames": [
+        "信息处理与统计",
+        "数感与计算"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q13.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第13题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-14",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 14,
+      "groupNo": 14,
+      "subNo": null,
+      "displayNo": "14",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "D",
+      "competencies": [
+        "i",
+        "n"
+      ],
+      "competencyNames": [
+        "信息处理与统计",
+        "数感与计算"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q14.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第14题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-15",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 15,
+      "groupNo": 15,
+      "subNo": null,
+      "displayNo": "15",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 4,
+      "answer": "A",
+      "competencies": [
+        "l",
+        "p"
+      ],
+      "competencyNames": [
+        "逻辑推理",
+        "问题解决"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q15.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第15题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-16",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 16,
+      "groupNo": 16,
+      "subNo": null,
+      "displayNo": "16",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "B",
+      "competencies": [
+        "s",
+        "l"
+      ],
+      "competencyNames": [
+        "空间想象",
+        "逻辑推理"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q16.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第16题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-17",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 17,
+      "groupNo": 17,
+      "subNo": null,
+      "displayNo": "17",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "C",
+      "competencies": [
+        "n",
+        "l"
+      ],
+      "competencyNames": [
+        "数感与计算",
+        "逻辑推理"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q17.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第17题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-18",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 18,
+      "groupNo": 18,
+      "subNo": null,
+      "displayNo": "18",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "A",
+      "competencies": [
+        "s",
+        "l"
+      ],
+      "competencyNames": [
+        "空间想象",
+        "逻辑推理"
+      ],
+      "soloLevel": "E",
+      "soloName": "E(抽象拓展结构)",
+      "image": "questions/L1/exam_202611/q18.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第18题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-19",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 19,
+      "groupNo": 19,
+      "subNo": null,
+      "displayNo": "19",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "D",
+      "competencies": [
+        "i",
+        "l"
+      ],
+      "competencyNames": [
+        "信息处理与统计",
+        "逻辑推理"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q19.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第19题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-20",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 20,
+      "groupNo": 20,
+      "subNo": null,
+      "displayNo": "20",
+      "part": "mcq",
+      "partName": "单项选择题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 5,
+      "answer": "C",
+      "competencies": [
+        "s",
+        "n"
+      ],
+      "competencyNames": [
+        "空间想象",
+        "数感与计算"
+      ],
+      "soloLevel": "M",
+      "soloName": "M(多点结构)",
+      "image": "questions/L1/exam_202611/q20.webp",
+      "contextImage": null,
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第20题.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-21-1",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 21,
+      "groupNo": 21,
+      "subNo": 1,
+      "displayNo": "探究(1)",
+      "part": "inquiry",
+      "partName": "探究创新题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 7,
+      "answer": "B",
+      "competencies": [
+        "l",
+        "n"
+      ],
+      "competencyNames": [
+        "逻辑推理",
+        "数感与计算"
+      ],
+      "soloLevel": "R",
+      "soloName": "R(关联结构)",
+      "image": "questions/L1/exam_202611/q21_1.webp",
+      "contextImage": "questions/L1/exam_202611/q21_context.webp",
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第21题（探究创新）.mp4",
+      "tagSource": "batch6_verified"
+    },
+    {
+      "questionId": "L1-exam-202611-21-2",
+      "paperId": "L1-exam-202611",
+      "level": 1,
+      "paperType": "exam",
+      "seq": 22,
+      "groupNo": 21,
+      "subNo": 2,
+      "displayNo": "探究(2)",
+      "part": "inquiry",
+      "partName": "探究创新题",
+      "inputType": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "score": 8,
+      "answer": "B",
+      "competencies": [
+        "l",
+        "n"
+      ],
+      "competencyNames": [
+        "逻辑推理",
+        "数感与计算"
+      ],
+      "soloLevel": "E",
+      "soloName": "E(抽象拓展结构)",
+      "image": "questions/L1/exam_202611/q21_2.webp",
+      "contextImage": "questions/L1/exam_202611/q21_context.webp",
+      "summary": "",
+      "videoFile": "L1/L1真题_new/L1真题-第21题（探究创新）.mp4",
+      "tagSource": "batch6_verified"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+<view class="report-page">
+  <view wx:if="{{loading}}" class="loading-wrap">
+    <image class="loading-bot float-anim" src="/assets/mascot/robot-study.png" mode="aspectFit" />
+    <text class="muted">正在生成多维报告...</text>
+  </view>
+
+  <block wx:elif="{{report}}">
+    <view class="container">
+      <!-- 1. 毛毡庆祝主卡（机器人 + 得分 + 评定等级） -->
+      <view
+        class="hero-card"
+        style="background: linear-gradient(135deg, {{report.paperThemeColor || '#1BA8DC'}}, #1E293B);"
+      >
+        <view class="hero-stitch">
+          <view class="hero-top">
+            <view class="hero-left">
+              <view class="rating-pill" style="background: {{ratingColor}};">
+                {{report.rating.code}} · {{report.rating.awardName}}
+              </view>
+              <view class="hero-title">{{report.paperTitle}}</view>
+              <view class="hero-meta">{{durationText}} · {{submittedAtText}}</view>
+            </view>
+            <image
+              class="hero-mascot float-anim"
+              src="{{report.rating.code === 'S' || report.rating.code === 'A+' || report.rating.code === 'A' ? '/assets/mascot/robot-hi.png' : '/assets/mascot/robot-study.png'}}"
+              mode="aspectFit"
+            />
+          </view>
+
+          <view class="score-strip">
+            <view class="s-cell">
+              <view class="s-num">{{report.totalScore}}<text class="s-sub">/{{report.maxScore}}</text></view>
+              <view class="s-lbl">得分</view>
+            </view>
+            <view class="s-div"></view>
+            <view class="s-cell">
+              <view class="s-num">{{report.correctCount}}<text class="s-sub">/{{report.totalCount}}</text></view>
+              <view class="s-lbl">答对</view>
+            </view>
+            <view class="s-div"></view>
+            <view class="s-cell">
+              <view class="s-num">{{accuracyText}}</view>
+              <view class="s-lbl">正确率</view>
+            </view>
+          </view>
+
+          <view wx:if="{{report.rating.nextTierGap !== null && report.rating.nextTierName}}" class="gap-tip">
+            距 {{report.rating.nextTierCode}} {{report.rating.nextTierName}} 仅差 {{report.rating.nextTierGap}} 分
+          </view>
+        </view>
+      </view>
+
+      <!-- 2. 核心素养六维雷达图 -->
+      <view class="card">
+        <view class="sec-title">核心素养分布</view>
+        <view class="radar-wrap">
+          <canvas type="2d" id="radarCanvas" class="radar-canvas"></canvas>
+        </view>
+        <view class="dim-list">
+          <view wx:for="{{activeCompetencies}}" wx:key="code" class="dim-item">
+            <view class="row-between">
+              <text class="dim-name">{{item.name}}</text>
+              <text class="dim-stat">{{item.correctCount}}/{{item.totalCount}} · {{item.rateText}}</text>
+            </view>
+            <view class="bar-track">
+              <view
+                class="bar-fill"
+                style="width: {{item.ratePercent}}%; background: {{report.paperThemeColor || '#1BA8DC'}};"
+              ></view>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <!-- 3. SOLO 思维结构层级 -->
+      <view class="card" wx:if="{{activeSolo.length > 0}}">
+        <view class="sec-title">SOLO 思维层级</view>
+        <view class="solo-grid">
+          <view wx:for="{{activeSolo}}" wx:key="code" class="solo-tile">
+            <view class="row-between">
+              <text class="solo-code">{{item.code}}</text>
+              <text class="solo-rate">{{item.rateText}}</text>
+            </view>
+            <view class="solo-name">{{item.shortName}}</view>
+            <view class="bar-track" style="margin-top: 12rpx;">
+              <view class="bar-fill" style="width: {{item.ratePercent}}%; background: #6366F1;"></view>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <!-- 4. 精简客观诊断 -->
+      <view class="card">
+        <view class="sec-title">智能诊断</view>
+        <view class="diag-chip-row" wx:if="{{strengthsText}}">
+          <text class="diag-tag ok">优势</text>
+          <text class="diag-val">{{strengthsText}}</text>
+        </view>
+        <view class="diag-chip-row" wx:if="{{weaknessesText}}">
+          <text class="diag-tag warn">突破</text>
+          <text class="diag-val">{{weaknessesText}}</text>
+        </view>
+        <view class="diag-note">{{report.diagnosis.soloInsight}}</view>
+      </view>
+
+      <!-- 5. 逐题正误矩阵 -->
+      <view class="card">
+        <view class="row-between" style="margin-bottom: 20rpx;">
+          <text class="sec-title" style="margin-bottom: 0;">逐题明细</text>
+          <text class="muted">点题号看原题</text>
+        </view>
+        <view class="matrix-grid">
+          <view
+            wx:for="{{report.itemResults}}"
+            wx:key="questionId"
+            class="matrix-cell {{item.isCorrect ? 'cell-ok' : 'cell-err'}}"
+            hover-class="tap-active"
+            data-index="{{index}}"
+            bindtap="onOpenItemModal"
+          >
+            <text class="cell-no">{{item.displayNo}}</text>
+            <text class="cell-mark">{{item.isCorrect ? '✓' : '✗'}}</text>
+            <text class="cell-ans">{{item.userAnswer || '-'}}/{{item.correctAnswer}}</text>
+          </view>
+        </view>
+      </view>
+
+      <!-- 底部操作按钮（全部 Flexbox 居中） -->
+      <view class="report-actions safe-bottom">
+        <view
+          wx:if="{{report.wrongCount > 0}}"
+          class="tap-btn act-wrong"
+          hover-class="tap-active"
+          bindtap="onGoMistakes"
+        >订正本次错题（{{report.wrongCount}} 题）</view>
+        <view class="row" style="gap: 20rpx; margin-top: 20rpx;">
+          <view class="tap-btn act-sub" hover-class="tap-active" bindtap="onRetryPaper">再测一次</view>
+          <view class="tap-btn act-home" hover-class="tap-active" bindtap="onGoHome">回首页</view>
+        </view>
+        <view class="footnote">* 评级依据往年参考分数线测算，仅供学习参考</view>
+      </view>
+    </view>
+
+    <!-- 原题复盘弹窗 -->
+    <view wx:if="{{previewItem}}" class="modal-mask" bindtap="onCloseItemModal">
+      <view class="modal-panel safe-bottom" catchtap="noop">
+        <view class="row-between modal-head">
+          <view class="row" style="gap: 12rpx;">
+            <text class="modal-title">第 {{previewItem.displayNo}} 题</text>
+            <text class="badge {{previewItem.isCorrect ? 'b-ok' : 'b-err'}}">
+              {{previewItem.isCorrect ? '答对' : '待订正'}}
+            </text>
+          </view>
+          <view class="modal-close" bindtap="onCloseItemModal">✕</view>
+        </view>
+        <view class="modal-ans-bar">
+          你的答案：<text class="strong">{{previewItem.userAnswer || '未答'}}</text>
+          　｜　标准答案：<text class="strong ok-txt">{{previewItem.correctAnswer}}</text>
+        </view>
+        <scroll-view class="modal-scroll" scroll-y>
+          <image
+            wx:if="{{previewItem.contextImageUrl}}"
+            class="modal-img"
+            src="{{previewItem.contextImageUrl}}"
+            mode="widthFix"
+            data-url="{{previewItem.contextImageUrl}}"
+            bindtap="onZoomImage"
+          />
+          <image
+            class="modal-img"
+            src="{{previewItem.imageUrl}}"
+            mode="widthFix"
+            data-url="{{previewItem.imageUrl}}"
+            bindtap="onZoomImage"
+          />
+        </scroll-view>
+      </view>
+    </view>
+  </block>
+</view>

@@ -1,0 +1,123 @@
+.profile-page {
+  min-height: 100vh;
+}
+
+.profile-hero {
+  background: linear-gradient(135deg, #1ba8dc, #2563eb);
+  border-radius: 36rpx;
+  padding: 14rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 14rpx 30rpx rgba(27, 168, 220, 0.22);
+}
+
+.hero-stitch {
+  border: 3rpx dashed rgba(255, 255, 255, 0.42);
+  border-radius: 26rpx;
+  padding: 28rpx 30rpx;
+  color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 26rpx;
+}
+
+.avatar-ring {
+  width: 128rpx;
+  height: 128rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+  border: 4rpx solid rgba(255, 255, 255, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.avatar-img {
+  width: 112rpx;
+  height: 112rpx;
+}
+
+.user-name {
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.user-sub {
+  font-size: 24rpx;
+  opacity: 0.9;
+  margin-top: 8rpx;
+}
+
+.org-pill {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-top: 10rpx;
+  background: rgba(255, 255, 255, 0.22);
+  padding: 4rpx 16rpx;
+  border-radius: 999rpx;
+  font-size: 21rpx;
+  font-weight: 600;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8rpx;
+  padding: 30rpx 16rpx;
+}
+
+.stat-cell {
+  text-align: center;
+}
+
+.stat-val {
+  font-size: 34rpx;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.stat-lbl {
+  font-size: 22rpx;
+  color: #7c8aa0;
+  margin-top: 8rpx;
+}
+
+.menu-card {
+  padding: 8rpx 32rpx;
+}
+
+.menu-item {
+  padding: 30rpx 0;
+  border-bottom: 2rpx solid #f5efe6;
+}
+
+.menu-item.last {
+  border-bottom: none;
+}
+
+.menu-hover {
+  opacity: 0.65;
+}
+
+.menu-lbl {
+  font-size: 29rpx;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.menu-val {
+  font-size: 26rpx;
+  color: #7c8aa0;
+}
+
+.logout-btn {
+  height: 86rpx;
+  background: #ffffff;
+  color: #dc2626;
+  border: 2rpx solid #fecaca;
+  border-radius: 26rpx;
+  font-size: 28rpx;
+}
+

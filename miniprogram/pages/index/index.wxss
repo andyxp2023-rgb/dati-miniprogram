@@ -1,0 +1,377 @@
+.home-page {
+  min-height: 100vh;
+}
+
+/* 1. 机器人迎宾毛毡主卡片 */
+.hero-card {
+  border-radius: 36rpx;
+  padding: 14rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 14rpx 32rpx rgba(30, 41, 59, 0.14);
+  overflow: hidden;
+  transition: background 0.25s ease;
+}
+
+.hero-stitch {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  border: 3rpx dashed rgba(255, 255, 255, 0.42);
+  border-radius: 26rpx;
+  padding: 28rpx 24rpx 28rpx 28rpx;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.hero-deco-plus,
+.hero-deco-mul {
+  position: absolute;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.13);
+  pointer-events: none;
+  line-height: 1;
+}
+
+.hero-deco-plus {
+  font-size: 96rpx;
+  right: 170rpx;
+  top: -12rpx;
+}
+
+.hero-deco-mul {
+  font-size: 84rpx;
+  right: 150rpx;
+  bottom: -16rpx;
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 0;
+  z-index: 2;
+}
+
+.hero-level-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.24);
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hero-rule-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.18);
+  padding: 8rpx 18rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.hero-heading {
+  font-size: 40rpx;
+  font-weight: 800;
+  margin-top: 20rpx;
+  letter-spacing: 1rpx;
+}
+
+.hero-chips {
+  display: flex;
+  flex-direction: row;
+  gap: 12rpx;
+  margin-top: 18rpx;
+}
+
+.h-chip {
+  font-size: 22rpx;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 6rpx 16rpx;
+  border-radius: 12rpx;
+  line-height: 1.2;
+}
+
+.hero-mascot {
+  width: 176rpx;
+  height: 184rpx;
+  flex-shrink: 0;
+  margin-left: 8rpx;
+  z-index: 2;
+  filter: drop-shadow(0 8rpx 14rpx rgba(15, 23, 42, 0.22));
+}
+
+/* 2. L1-L6 六色等宽切换条 */
+.level-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 12rpx;
+  margin-bottom: 34rpx;
+}
+
+.level-pill {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 98rpx;
+  background: #ffffff;
+  color: #475569;
+  border-radius: 22rpx;
+  border: 2rpx solid rgba(226, 214, 195, 0.7);
+  box-shadow: 0 6rpx 14rpx rgba(120, 88, 40, 0.05);
+  transition: all 0.18s ease;
+}
+
+.level-pill.is-active {
+  border-color: transparent;
+  transform: translateY(-4rpx);
+}
+
+.lp-main {
+  font-size: 28rpx;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.lp-sub {
+  font-size: 20rpx;
+  opacity: 0.85;
+  margin-top: 4rpx;
+  line-height: 1;
+}
+
+/* 异常 & 加载 */
+.error-card {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.error-title {
+  font-size: 30rpx;
+  font-weight: 800;
+  color: #b91c1c;
+  margin-bottom: 8rpx;
+}
+
+.error-text {
+  font-size: 24rpx;
+  color: #7f1d1d;
+  margin-bottom: 22rpx;
+  word-break: break-all;
+}
+
+.retry-btn {
+  height: 76rpx;
+  background: #ffffff;
+  color: #dc2626;
+  border: 2rpx solid #f87171;
+  font-size: 26rpx;
+}
+
+.loading-box {
+  text-align: center;
+  padding: 72rpx 24rpx;
+}
+
+/* 3. 高呼吸感试卷卡片 */
+.paper-card {
+  padding: 34rpx 32rpx 32rpx;
+  margin-bottom: 30rpx;
+}
+
+.paper-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.paper-icon-wrap {
+  width: 104rpx;
+  height: 104rpx;
+  border-radius: 28rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-right: 22rpx;
+}
+
+.paper-icon {
+  width: 76rpx;
+  height: 76rpx;
+}
+
+.paper-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.paper-title-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12rpx;
+  flex-wrap: wrap;
+}
+
+.paper-title {
+  font-size: 34rpx;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.draft-pill {
+  font-size: 20rpx;
+  font-weight: 700;
+  color: #b45309;
+  background: #fef3c7;
+  padding: 4rpx 14rpx;
+  border-radius: 999rpx;
+}
+
+.paper-meta {
+  font-size: 24rpx;
+  color: #64748b;
+  margin-top: 8rpx;
+}
+
+.best-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12rpx 18rpx;
+  border-radius: 20rpx;
+  margin-left: 14rpx;
+  flex-shrink: 0;
+}
+
+.best-score {
+  font-size: 28rpx;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.best-grade {
+  font-size: 21rpx;
+  font-weight: 700;
+  margin-top: 4rpx;
+  opacity: 0.9;
+}
+
+.paper-actions {
+  display: flex;
+  flex-direction: row;
+  gap: 20rpx;
+  margin-top: 30rpx;
+}
+
+.p-btn-main {
+  flex: 1.35;
+  height: 86rpx;
+  color: #ffffff;
+  font-size: 29rpx;
+  border-radius: 24rpx;
+}
+
+.p-btn-sub {
+  flex: 1;
+  height: 86rpx;
+  font-size: 28rpx;
+  border-radius: 24rpx;
+}
+
+/* 评分规则弹窗 */
+.modal-mask {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.48);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  z-index: 999;
+}
+
+.modal-card {
+  background: #ffffff;
+  border-top-left-radius: 36rpx;
+  border-top-right-radius: 36rpx;
+  padding: 36rpx 32rpx 40rpx;
+}
+
+.modal-title {
+  font-size: 32rpx;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.modal-close {
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: 50%;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 26rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rule-desc {
+  font-size: 26rpx;
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 26rpx;
+}
+
+.tier-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 16rpx;
+  margin-bottom: 32rpx;
+}
+
+.tier-box {
+  flex: 1;
+  border: 2rpx solid #e2e8f0;
+  border-radius: 22rpx;
+  padding: 20rpx 12rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tier-code {
+  font-size: 34rpx;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.tier-name {
+  font-size: 22rpx;
+  color: #475569;
+  margin-top: 6rpx;
+}
+
+.tier-val {
+  font-size: 26rpx;
+  font-weight: 800;
+  color: #0f172a;
+  margin-top: 8rpx;
+}
+
+.modal-ok-btn {
+  height: 86rpx;
+  color: #ffffff;
+  font-size: 29rpx;
+}

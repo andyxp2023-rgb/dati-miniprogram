@@ -1,0 +1,16 @@
+[Unit]
+Description=Math Is Fun (SXHW MIF) MiniProgram API Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/sxhw-mif/server
+ExecStart=/usr/bin/node /opt/sxhw-mif/server/src/server.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

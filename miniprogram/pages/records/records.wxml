@@ -1,0 +1,65 @@
+<view class="records-page">
+  <view class="filter-bar">
+    <scroll-view class="lvl-scroll" scroll-x enable-flex show-scrollbar="{{false}}">
+      <view class="lvl-row">
+        <view
+          wx:for="{{levelTabs}}"
+          wx:key="value"
+          class="tap-btn lvl-pill {{levelFilter === item.value ? 'active' : ''}}"
+          data-val="{{item.value}}"
+          bindtap="onSwitchLevel"
+        >{{item.label}}</view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <view class="container" style="padding-top: 24rpx;">
+    <view wx:if="{{!loggedIn}}" class="empty-box">
+      <image class="empty-mascot float-anim" src="/assets/mascot/icon-exam.png" mode="aspectFit" />
+      <view class="empty-title">登录学员账号查看作答记录</view>
+      <view class="muted" style="margin-bottom: 32rpx;">登录后随时回看每一次多维素养测评报告</view>
+      <view class="tap-btn btn-primary" style="width: 320rpx;" hover-class="tap-active" bindtap="onGoLogin">立即登录</view>
+    </view>
+
+    <view wx:elif="{{loading}}" class="card loading-box">
+      <text class="muted">正在加载记录...</text>
+    </view>
+
+    <view wx:elif="{{items.length === 0}}" class="empty-box">
+      <image class="empty-mascot float-anim" src="/assets/mascot/icon-exam.png" mode="aspectFit" />
+      <view class="empty-title">还没有作答记录</view>
+      <view class="muted" style="margin-bottom: 32rpx;">完成任意一套试卷即可生成多维报告</view>
+      <view class="tap-btn btn-primary" style="width: 320rpx;" hover-class="tap-active" bindtap="onGoHome">去选卷闯关</view>
+    </view>
+
+    <view
+      wx:for="{{items}}"
+      wx:key="attemptId"
+      class="card rec-card"
+      hover-class="tap-active"
+      data-id="{{item.attemptId}}"
+      bindtap="onOpenReport"
+    >
+      <view class="row-between">
+        <view class="row" style="gap: 12rpx;">
+          <text class="badge" style="background: {{item.bgColor || '#EBF8FD'}}; color: {{item.themeColor || '#1BA8DC'}};">L{{item.level}}</text>
+          <text class="rec-title">{{item.paperType === 'exam' ? '2026年11月真题' : '官方样题'}}</text>
+        </view>
+        <text class="rec-grade" style="background: {{item.ratingColor}};">{{item.ratingCode}} · {{item.awardName}}</text>
+      </view>
+
+      <view class="rec-stats row-between">
+        <view>
+          <text class="rec-score">{{item.totalScore}}</text>
+          <text class="rec-max"> / {{item.maxScore}} 分</text>
+        </view>
+        <text class="muted">答对 {{item.correctCount}}/{{item.totalCount}}（{{item.accuracyText}}）</text>
+      </view>
+
+      <view class="rec-foot row-between">
+        <text class="muted">{{item.mode === 'practice' ? '练习' : '测评'}} · {{item.durationText}}</text>
+        <text class="muted">{{item.timeText}} ›</text>
+      </view>
+    </view>
+  </view>
+</view>

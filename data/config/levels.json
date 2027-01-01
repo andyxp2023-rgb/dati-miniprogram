@@ -1,0 +1,222 @@
+{
+  "version": "2026.12.28",
+  "competencies": {
+    "s": {
+      "code": "s",
+      "name": "空间想象",
+      "shortName": "空间想象",
+      "en": "Spatial Imagination"
+    },
+    "l": {
+      "code": "l",
+      "name": "逻辑推理",
+      "shortName": "逻辑推理",
+      "en": "Logical Reasoning"
+    },
+    "n": {
+      "code": "n",
+      "name": "数感与计算",
+      "shortName": "数感计算",
+      "en": "Number Sense & Calculation"
+    },
+    "i": {
+      "code": "i",
+      "name": "信息处理与统计",
+      "shortName": "信息统计",
+      "en": "Information & Statistics"
+    },
+    "a": {
+      "code": "a",
+      "name": "生活应用与常识",
+      "shortName": "生活应用",
+      "en": "Real-World Application"
+    },
+    "p": {
+      "code": "p",
+      "name": "问题解决",
+      "shortName": "问题解决",
+      "en": "Problem Solving"
+    }
+  },
+  "soloTiers": {
+    "U": {
+      "code": "U",
+      "name": "U(单点结构)",
+      "shortName": "单点结构",
+      "order": 1,
+      "desc": "提取并运用单一条件直接作答"
+    },
+    "M": {
+      "code": "M",
+      "name": "M(多点结构)",
+      "shortName": "多点结构",
+      "order": 2,
+      "desc": "结合多个独立信息分步处理"
+    },
+    "R": {
+      "code": "R",
+      "name": "R(关联结构)",
+      "shortName": "关联结构",
+      "order": 3,
+      "desc": "整合多条件建立内在逻辑关联"
+    },
+    "E": {
+      "code": "E",
+      "name": "E(抽象拓展结构)",
+      "shortName": "抽象拓展",
+      "order": 4,
+      "desc": "抽象规律、分类讨论与高阶迁移"
+    }
+  },
+  "awardTiers": [
+    {
+      "code": "S",
+      "awardName": "数智通极",
+      "awardEn": "High Distinction",
+      "proficiency": "卓越",
+      "percentileHint": "排名前 10%",
+      "promotion": "自动晋级，下次可任意跳级、计入连击",
+      "badgeColor": "#D97706"
+    },
+    {
+      "code": "A+",
+      "awardName": "数智穷理",
+      "awardEn": "Distinction",
+      "proficiency": "优秀",
+      "percentileHint": "排名前 10%-30%",
+      "promotion": "自动晋级，可进行下一等级挑战",
+      "badgeColor": "#2563EB"
+    },
+    {
+      "code": "A",
+      "awardName": "数智开蒙",
+      "awardEn": "Credit",
+      "proficiency": "良好",
+      "percentileHint": "排名前 30%-60%",
+      "promotion": "自动晋级，可进行下一等级挑战",
+      "badgeColor": "#059669"
+    },
+    {
+      "code": "B+",
+      "awardName": "数智之星",
+      "awardEn": "Proficiency",
+      "proficiency": "合格",
+      "percentileHint": "至少答对 2 题",
+      "promotion": "留在本级继续夯实基础",
+      "badgeColor": "#6366F1"
+    },
+    {
+      "code": "C",
+      "awardName": "继续探索",
+      "awardEn": "Keep Exploring",
+      "proficiency": "起步",
+      "percentileHint": "答对不足 2 题",
+      "promotion": "建议结合错题本逐题复盘",
+      "badgeColor": "#64748B"
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "levelName": "LEVEL 1",
+      "gradeLabel": "1年级",
+      "durationMinutes": 60,
+      "totalScore": 95,
+      "questionCount": 22,
+      "themeColor": "#1BA8DC",
+      "themeDark": "#0E7CA8",
+      "bgColor": "#EBF8FD",
+      "thresholds": {
+        "S": 69,
+        "A+": 54,
+        "A": 41
+      },
+      "scoringSummary": "1-5题每题3分，6-15题每题4分，16-20题每题5分，探究创新题(7+8)共15分，答错/不答0分。"
+    },
+    {
+      "level": 2,
+      "levelName": "LEVEL 2",
+      "gradeLabel": "2年级",
+      "durationMinutes": 60,
+      "totalScore": 95,
+      "questionCount": 22,
+      "themeColor": "#2563EB",
+      "themeDark": "#1D4ED8",
+      "bgColor": "#EEF4FF",
+      "thresholds": {
+        "S": 81,
+        "A+": 69,
+        "A": 53
+      },
+      "scoringSummary": "1-5题每题3分，6-15题每题4分，16-20题每题5分，探究创新题(7+8)共15分，答错/不答0分。"
+    },
+    {
+      "level": 3,
+      "levelName": "LEVEL 3",
+      "gradeLabel": "3年级",
+      "durationMinutes": 75,
+      "totalScore": 115,
+      "questionCount": 27,
+      "themeColor": "#4BA829",
+      "themeDark": "#367E1C",
+      "bgColor": "#EFF9EA",
+      "thresholds": {
+        "S": 100,
+        "A+": 86,
+        "A": 69
+      },
+      "scoringSummary": "1-10题每题3分，11-20题每题4分，21-25填空题每题6分，探究创新题(7+8)共15分，答错/不答0分。"
+    },
+    {
+      "level": 4,
+      "levelName": "LEVEL 4",
+      "gradeLabel": "4年级",
+      "durationMinutes": 75,
+      "totalScore": 115,
+      "questionCount": 27,
+      "themeColor": "#E08E1B",
+      "themeDark": "#B36A0B",
+      "bgColor": "#FFF7E8",
+      "thresholds": {
+        "S": 105,
+        "A+": 91,
+        "A": 72
+      },
+      "scoringSummary": "1-10题每题3分，11-20题每题4分，21-25填空题每题6分，探究创新题(7+8)共15分，答错/不答0分。"
+    },
+    {
+      "level": 5,
+      "levelName": "LEVEL 5",
+      "gradeLabel": "5年级",
+      "durationMinutes": 75,
+      "totalScore": 115,
+      "questionCount": 27,
+      "themeColor": "#7339E5",
+      "themeDark": "#5521BA",
+      "bgColor": "#F4EEFF",
+      "thresholds": {
+        "S": 95,
+        "A+": 75,
+        "A": 59
+      },
+      "scoringSummary": "1-10题每题3分，11-20题每题4分，21-25填空题每题6分，探究创新题(7+8)共15分，答错/不答0分。"
+    },
+    {
+      "level": 6,
+      "levelName": "LEVEL 6",
+      "gradeLabel": "6年级",
+      "durationMinutes": 75,
+      "totalScore": 115,
+      "questionCount": 27,
+      "themeColor": "#DF1D7A",
+      "themeDark": "#B0125E",
+      "bgColor": "#FFF0F7",
+      "thresholds": {
+        "S": 92,
+        "A+": 75,
+        "A": 59
+      },
+      "scoringSummary": "1-10题每题3分，11-20题每题4分，21-25填空题每题6分，探究创新题(7+8)共15分，答错/不答0分。"
+    }
+  ]
+}

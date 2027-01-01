@@ -1,0 +1,120 @@
+{
+  "generatedAt": "2026-12-30T05:40:07.466Z",
+  "buildVersion": "2026.12.28",
+  "totalLevels": 6,
+  "totalPapers": 12,
+  "totalScorableQuestions": 304,
+  "taggedQuestions": 304,
+  "pendingTagQuestions": 0,
+  "matchedVideos": 304,
+  "paperChecks": [
+    {
+      "paperId": "L1-sample",
+      "questionCount": 22,
+      "totalScore": 95,
+      "choiceCount": 22,
+      "numberCount": 0,
+      "taggedCount": 22,
+      "videoMappedCount": 22
+    },
+    {
+      "paperId": "L1-exam-202611",
+      "questionCount": 22,
+      "totalScore": 95,
+      "choiceCount": 22,
+      "numberCount": 0,
+      "taggedCount": 22,
+      "videoMappedCount": 22
+    },
+    {
+      "paperId": "L2-sample",
+      "questionCount": 22,
+      "totalScore": 95,
+      "choiceCount": 22,
+      "numberCount": 0,
+      "taggedCount": 22,
+      "videoMappedCount": 22
+    },
+    {
+      "paperId": "L2-exam-202611",
+      "questionCount": 22,
+      "totalScore": 95,
+      "choiceCount": 22,
+      "numberCount": 0,
+      "taggedCount": 22,
+      "videoMappedCount": 22
+    },
+    {
+      "paperId": "L3-sample",
+      "questionCount": 27,
+      "totalScore": 115,
+      "choiceCount": 22,
+      "numberCount": 5,
+      "taggedCount": 27,
+      "videoMappedCount": 27
+    },
+    {
+      "paperId": "L3-exam-202611",
+      "questionCount": 27,
+      "totalScore": 115,
+      "choiceCount": 22,
+      "numberCount": 5,
+      "taggedCount": 27,
+      "videoMappedCount": 27
+    },
+    {
+      "paperId": "L4-sample",
+      "questionCount": 27,
+      "totalScore": 115,
+      "choiceCount": 22,
+      "numberCount": 5,
+      "taggedCount": 27,
+      "videoMappedCount": 27
+    },
+    {
+      "paperId": "L4-exam-202611",
+      "questionCount": 27,
+      "totalScore": 115,
+      "choiceCount": 22,
+      "numberCount": 5,
+      "taggedCount": 27,
+      "videoMappedCount": 27
+    },
+    {
+      "paperId": "L5-sample",
+      "questionCount": 27,
+      "totalScore": 115,
+      "choiceCount": 20,
+      "numberCount": 7,
+      "taggedCount": 27,
+      "videoMappedCount": 27
+    },
+    {
+      "paperId": "L5-exam-202611",
+      "questionCount": 27,
+      "totalScore": 115,
+      "choiceCount": 22,
+      "numberCount": 5,
+      "taggedCount": 27,
+      "videoMappedCount": 27
+    },
+    {
+      "paperId": "L6-sample",
+      "questionCount": 27,
+      "totalScore": 115,
+      "choiceCount": 20,
+      "numberCount": 7,
+      "taggedCount": 27,
+      "videoMappedCount": 27
+    },
+    {
+      "paperId": "L6-exam-202611",
+      "questionCount": 27,
+      "totalScore": 115,
+      "choiceCount": 22,
+      "numberCount": 5,
+      "taggedCount": 27,
+      "videoMappedCount": 27
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sxhw-mif-api",
+  "version": "1.0.0",
+  "description": "数学好玩 · MIF 微信小程序前后端分离后端服务",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/seed.js",
+    "test": "node scripts/test_api.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

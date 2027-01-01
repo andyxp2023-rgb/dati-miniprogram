@@ -1,0 +1,206 @@
+<view class="quiz-page">
+  <view wx:if="{{loading}}" class="loading-wrap">
+    <image class="loading-bot float-anim" src="/assets/mascot/robot-study.png" mode="aspectFit" />
+    <text class="muted">正在展开试卷...</text>
+  </view>
+
+  <block wx:elif="{{paper && currentQuestion}}">
+    <!-- 顶部状态条 -->
+    <view class="top-bar">
+      <view class="row" style="gap: 14rpx;">
+        <view class="mode-tag" style="background: {{paper.bgColor}}; color: {{paper.themeDark}};">
+          {{mode === 'exam' ? '测评' : '练习'}}
+        </view>
+        <text class="timer-text">{{timerDisplay}}</text>
+      </view>
+      <view class="row" style="gap: 14rpx;">
+        <view class="tap-btn sheet-btn" hover-class="tap-active" bindtap="onToggleSheet">
+          {{answeredCount}}/{{questions.length}} 题卡
+        </view>
+        <view
+          class="tap-btn submit-top-btn"
+          style="background: {{paper.themeColor}};"
+          hover-class="tap-active"
+          bindtap="onConfirmSubmit"
+        >交卷</view>
+      </view>
+    </view>
+
+    <!-- 细进度条 -->
+    <view class="progress-track">
+      <view
+        class="progress-fill"
+        style="width: {{progressPercent}}%; background: {{paper.themeColor}};"
+      ></view>
+    </view>
+
+    <scroll-view class="quiz-body" scroll-y scroll-top="{{scrollTop}}">
+      <view class="inner-pad">
+        <!-- 题头精简胶囊栏 -->
+        <view class="q-head-row">
+          <view class="row" style="gap: 12rpx; flex-wrap: wrap;">
+            <text class="q-no" style="color: {{paper.themeDark}};">
+              {{currentQuestion.part === 'inquiry' ? currentQuestion.displayNo : '第 ' + currentQuestion.displayNo + ' 题'}}
+            </text>
+            <text class="q-score">{{currentQuestion.score}}分</text>
+            <text
+              wx:for="{{currentQuestion.competencyNames}}"
+              wx:key="*this"
+              class="comp-tag"
+              style="background: {{paper.bgColor}}; color: {{paper.themeDark}};"
+            >{{item}}</text>
+            <text wx:if="{{currentQuestion.soloLevel}}" class="solo-tag">{{currentQuestion.soloLevel}}</text>
+          </view>
+          <view
+            class="tap-btn flag-btn {{flaggedMap[currentQuestion.questionId] ? 'flagged' : ''}}"
+            hover-class="tap-active"
+            bindtap="onToggleFlag"
+          >{{flaggedMap[currentQuestion.questionId] ? '★' : '☆'}}</view>
+        </view>
+
+        <!-- 探究创新题共用背景材料区 -->
+        <view wx:if="{{currentQuestion.contextImageUrl}}" class="context-card">
+          <view class="row-between context-head" bindtap="onToggleContext">
+            <text class="context-title">📖 探究材料</text>
+            <text class="context-toggle">{{showContext ? '收起 ▲' : '展开 ▼'}}</text>
+          </view>
+          <view wx:if="{{showContext}}" class="context-body">
+            <image
+              class="q-image"
+              src="{{currentQuestion.contextImageUrl}}"
+              mode="widthFix"
+              lazy-load
+              data-url="{{currentQuestion.contextImageUrl}}"
+              bindtap="onPreviewImage"
+            />
+          </view>
+        </view>
+
+        <!-- 高清题面图卡（右上角轻量放大角标，去掉冗长提示语） -->
+        <view class="card image-card">
+          <image
+            class="q-image"
+            src="{{currentQuestion.imageUrl}}"
+            mode="widthFix"
+            data-url="{{currentQuestion.imageUrl}}"
+            bindtap="onPreviewImage"
+          />
+          <view
+            class="zoom-pill"
+            data-url="{{currentQuestion.imageUrl}}"
+            bindtap="onPreviewImage"
+          >🔍 放大</view>
+        </view>
+
+        <!-- 作答区 -->
+        <view class="card answer-card">
+          <!-- 单选题 A - E（立体毛毡感大圆角按键） -->
+          <block wx:if="{{currentQuestion.inputType === 'choice'}}">
+            <view class="options-grid">
+              <view
+                wx:for="{{currentQuestion.options}}"
+                wx:key="*this"
+                class="tap-btn opt-btn {{currentAnswer === item ? 'selected' : ''}}"
+                style="{{currentAnswer === item ? 'background:' + paper.themeColor + ';color:#fff;border-color:' + paper.themeColor + ';box-shadow:0 6rpx 0 ' + paper.themeDark + ';' : ''}}"
+                hover-class="tap-active"
+                data-val="{{item}}"
+                bindtap="onChooseOption"
+              >{{item}}</view>
+            </view>
+          </block>
+
+          <!-- 整数填空题（定制大按键数字键盘） -->
+          <block wx:else>
+            <view class="num-display" style="border-color: {{currentAnswer ? paper.themeColor : '#E2D6C3'}};">
+              <text class="num-val {{currentAnswer ? '' : 'placeholder'}}">
+                {{currentAnswer || '输入整数答案'}}
+              </text>
+              <view wx:if="{{currentAnswer}}" class="tap-btn num-clear-mini" bindtap="onNumClear">清空</view>
+            </view>
+            <view class="numpad">
+              <view
+                wx:for="{{numKeys}}"
+                wx:key="*this"
+                class="tap-btn num-key"
+                hover-class="tap-active"
+                data-key="{{item}}"
+                bindtap="onNumTap"
+              >{{item}}</view>
+              <view class="tap-btn num-key key-fn" hover-class="tap-active" bindtap="onNumClear">清空</view>
+              <view class="tap-btn num-key" hover-class="tap-active" data-key="0" bindtap="onNumTap">0</view>
+              <view class="tap-btn num-key key-fn" hover-class="tap-active" bindtap="onNumBackspace">⌫</view>
+            </view>
+          </block>
+
+          <!-- 自由练习模式：核对答案 -->
+          <view wx:if="{{mode === 'practice'}}" class="practice-bar">
+            <view
+              class="tap-btn check-btn"
+              style="border-color: {{paper.themeColor}}; color: {{paper.themeDark}};"
+              hover-class="tap-active"
+              bindtap="onCheckCurrent"
+            >核对本题</view>
+          </view>
+
+          <view wx:if="{{currentFeedback}}" class="feedback-box {{currentFeedback.isCorrect ? 'fb-ok' : 'fb-err'}}">
+            <view class="fb-title">
+              {{currentFeedback.isCorrect ? '✓ 答对啦！+' + currentFeedback.earnedScore + ' 分' : '✗ 答案：' + currentFeedback.correctAnswer + '（已收进错题本）'}}
+            </view>
+          </view>
+        </view>
+      </view>
+    </scroll-view>
+
+    <!-- 底部切题导航栏（全部 Flexbox 居中） -->
+    <view class="bottom-nav safe-bottom">
+      <view
+        class="tap-btn nav-btn nav-prev {{currentIndex === 0 ? 'is-disabled' : ''}}"
+        hover-class="{{currentIndex === 0 ? '' : 'tap-active'}}"
+        bindtap="onPrev"
+      >上一题</view>
+      <view
+        wx:if="{{currentIndex < questions.length - 1}}"
+        class="tap-btn nav-btn nav-next"
+        style="background: {{paper.themeColor}}; box-shadow: 0 6rpx 0 {{paper.themeDark}};"
+        hover-class="tap-active"
+        bindtap="onNext"
+      >下一题</view>
+      <view
+        wx:else
+        class="tap-btn nav-btn nav-next"
+        style="background: {{paper.themeColor}}; box-shadow: 0 6rpx 0 {{paper.themeDark}};"
+        hover-class="tap-active"
+        bindtap="onConfirmSubmit"
+      >交卷看报告</view>
+    </view>
+
+    <!-- 答题卡弹窗 -->
+    <view wx:if="{{showSheet}}" class="sheet-mask" bindtap="onToggleSheet">
+      <view class="sheet-panel safe-bottom" catchtap="noop">
+        <view class="row-between sheet-header">
+          <text class="sheet-title">答题卡（{{answeredCount}}/{{questions.length}}）</text>
+          <view class="sheet-close" bindtap="onToggleSheet">✕</view>
+        </view>
+        <scroll-view class="sheet-grid-scroll" scroll-y>
+          <view class="sheet-grid">
+            <view
+              wx:for="{{questions}}"
+              wx:key="questionId"
+              class="tap-btn sheet-cell {{index === currentIndex ? 'is-curr' : ''}} {{flaggedMap[item.questionId] ? 'is-flag' : ''}}"
+              style="{{answers[item.questionId] ? 'background:' + paper.themeColor + ';color:#fff;border-color:' + paper.themeColor : ''}}"
+              hover-class="tap-active"
+              data-index="{{index}}"
+              bindtap="onJumpQuestion"
+            >{{item.displayNo}}</view>
+          </view>
+        </scroll-view>
+        <view
+          class="tap-btn sheet-submit-btn"
+          style="background: {{paper.themeColor}};"
+          hover-class="tap-active"
+          bindtap="onConfirmSubmit"
+        >交卷并生成报告</view>
+      </view>
+    </view>
+  </block>
+</view>

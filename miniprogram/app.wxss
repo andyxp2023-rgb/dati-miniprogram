@@ -1,0 +1,165 @@
+/* ============================================================
+   「毛毡手作 × 暖奶油方格本」全局视觉规范
+   灵感源自「数学好玩」毛茸茸机器人与方格笔记本视觉语言
+   ============================================================ */
+
+page {
+  background-color: #fffbf4;
+  background-image:
+    linear-gradient(to right, rgba(217, 175, 118, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 175, 118, 0.09) 1px, transparent 1px);
+  background-size: 36rpx 36rpx;
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+  font-size: 28rpx;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+
+view, text, scroll-view, button, input, textarea, image {
+  box-sizing: border-box;
+}
+
+.container {
+  padding: 28rpx 32rpx 56rpx;
+}
+
+/* 暖白毛毡卡片：留白充足、轻边框、温柔投影 */
+.card {
+  background: #ffffff;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  border: 2rpx solid rgba(226, 214, 195, 0.55);
+  box-shadow: 0 10rpx 28rpx rgba(120, 88, 40, 0.06);
+  margin-bottom: 28rpx;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.row-between {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rpx 18rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* ============================================================
+   全局统一按钮系统：强制 Flexbox 绝对居中，彻底修复微信 v2 偏移
+   ============================================================ */
+button {
+  margin: 0;
+  padding: 0;
+  min-height: 0;
+  line-height: 1;
+  background: transparent;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button::after {
+  border: none;
+  display: none;
+}
+
+.tap-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1;
+  border-radius: 999rpx;
+  font-weight: 700;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.tap-active {
+  transform: translateY(3rpx) scale(0.98);
+  opacity: 0.9;
+}
+
+.btn-primary {
+  width: 100%;
+  height: 88rpx;
+  background: #1ba8dc;
+  color: #ffffff;
+  border-radius: 999rpx;
+  font-size: 29rpx;
+  font-weight: 700;
+  box-shadow: 0 8rpx 18rpx rgba(27, 168, 220, 0.25);
+}
+
+.btn-outline {
+  width: 100%;
+  height: 88rpx;
+  background: #ffffff;
+  color: #1ba8dc;
+  border: 3rpx solid #1ba8dc;
+  border-radius: 999rpx;
+  font-size: 29rpx;
+  font-weight: 700;
+}
+
+.muted {
+  color: #7c8aa0;
+  font-size: 24rpx;
+}
+
+.empty-box {
+  padding: 72rpx 40rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.empty-mascot {
+  width: 200rpx;
+  height: 200rpx;
+  margin-bottom: 24rpx;
+}
+
+.empty-title {
+  font-size: 32rpx;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 10rpx;
+}
+
+.safe-bottom {
+  padding-bottom: calc(24rpx + env(safe-area-inset-bottom));
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0rpx);
+  }
+  50% {
+    transform: translateY(-8rpx);
+  }
+}
+
+.float-anim {
+  animation: floatSlow 3.4s ease-in-out infinite;
+}

@@ -1,0 +1,52 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/login",
+    "pages/quiz/quiz",
+    "pages/report/report",
+    "pages/mistakes/mistakes",
+    "pages/records/records",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#FFFBF4",
+    "navigationBarTitleText": "数趣思维自测",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFFBF4"
+  },
+  "tabBar": {
+    "color": "#94A3B8",
+    "selectedColor": "#1BA8DC",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "测评",
+        "iconPath": "assets/tab/home.png",
+        "selectedIconPath": "assets/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/mistakes/mistakes",
+        "text": "错题本",
+        "iconPath": "assets/tab/mistake.png",
+        "selectedIconPath": "assets/tab/mistake-active.png"
+      },
+      {
+        "pagePath": "pages/records/records",
+        "text": "记录",
+        "iconPath": "assets/tab/record.png",
+        "selectedIconPath": "assets/tab/record-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "assets/tab/profile.png",
+        "selectedIconPath": "assets/tab/profile-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
